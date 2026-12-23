@@ -4,46 +4,46 @@ kind: Plugin
 metadata:
   name: railgrid
 spec:
-  version: v0.4.19
+  version: v0.4.20
   platforms:
     - bin: kubectl-railgrid.exe
-      uri: https://downloads.railgrid.ai/cli/railgrid/v0.4.19/kubectl-railgrid_Windows_x86_64.tar.gz
-      sha256: b43f5a05d4aed3a8df91f35f3ce79ea30db427c17451600da62d5385e9666c1c
+      uri: https://downloads.railgrid.ai/cli/railgrid/v0.4.20/kubectl-railgrid_Windows_x86_64.tar.gz
+      sha256: 8b496161a93264b5c751a7c877b1168b811ce1fc38aa85f2607ce830bc0f75c2
       selector:
         matchLabels:
           os: windows
           arch: amd64
     - bin: kubectl-railgrid.exe
-      uri: https://downloads.railgrid.ai/cli/railgrid/v0.4.19/kubectl-railgrid_Windows_arm64.tar.gz
-      sha256: 671745097004c61121bded1dace20f357d1deef7108ddeb0b7af5d867ae5d6fe
+      uri: https://downloads.railgrid.ai/cli/railgrid/v0.4.20/kubectl-railgrid_Windows_arm64.tar.gz
+      sha256: 235e35666205093edff2f411ad0f04cdfe2de94b54cb245b3b11478f7a67b1a1
       selector:
         matchLabels:
           os: windows
           arch: arm64
     - bin: kubectl-railgrid
-      uri: https://downloads.railgrid.ai/cli/railgrid/v0.4.19/kubectl-railgrid_Linux_x86_64.tar.gz
-      sha256: a8b65afaae8ab78afc63e92077b605591f7cccf05c7959eadb85b0c37885106d
+      uri: https://downloads.railgrid.ai/cli/railgrid/v0.4.20/kubectl-railgrid_Linux_x86_64.tar.gz
+      sha256: d9d312d3f0aa4197f5345dbb10af0dad54d50bfc33254f8684009bd2a2fb36c6
       selector:
         matchLabels:
           os: linux
           arch: amd64
     - bin: kubectl-railgrid
-      uri: https://downloads.railgrid.ai/cli/railgrid/v0.4.19/kubectl-railgrid_Linux_aarch64.tar.gz
-      sha256: 5c5d273a9f2aa069958aac8a25feda87caa2d1e064f3c557eb6416d013a6d810
+      uri: https://downloads.railgrid.ai/cli/railgrid/v0.4.20/kubectl-railgrid_Linux_aarch64.tar.gz
+      sha256: 334d6c915d1607d25935b61331945e9e02fa9e1b01077a90b04d20f54c97ce6b
       selector:
         matchLabels:
           os: linux
           arch: arm64
     - bin: kubectl-railgrid
-      uri: https://downloads.railgrid.ai/cli/railgrid/v0.4.19/kubectl-railgrid_Darwin_x86_64.tar.gz
-      sha256: d54fcd16301774b7e5cffccfc94d067701a7005e02b75486dafa70c3caba662a
+      uri: https://downloads.railgrid.ai/cli/railgrid/v0.4.20/kubectl-railgrid_Darwin_x86_64.tar.gz
+      sha256: e01d9fea0456173e685f33ab0c08270e85d873fc483c3ee99336f82a1fb65dfa
       selector:
         matchLabels:
           os: darwin
           arch: amd64
     - bin: kubectl-railgrid
-      uri: https://downloads.railgrid.ai/cli/railgrid/v0.4.19/kubectl-railgrid_Darwin_arm64.tar.gz
-      sha256: 1026fbc924c7dcf104112ed6a1e20a9e1e82ee6b9b615bc91ff165ae1b33e7c0
+      uri: https://downloads.railgrid.ai/cli/railgrid/v0.4.20/kubectl-railgrid_Darwin_arm64.tar.gz
+      sha256: d915b099aad6a277b958b78212abf53fb5abc9c3e1abbfab153fd7f6e8e06204
       selector:
         matchLabels:
           os: darwin
